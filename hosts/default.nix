@@ -24,6 +24,7 @@
       "cursor"
       "google-chrome"
       "iterm2"
+      "kdiff3"
       "lens"
       "postman"
       "zoom"
@@ -40,6 +41,7 @@
   };
 
   # Required nix-darwin settings
+  system.primaryUser = "marcoscandeia";
   system.stateVersion = 5;
 
   # Let the Determinate Nix installer manage nix itself

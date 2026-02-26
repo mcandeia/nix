@@ -35,7 +35,6 @@
     gh
     hstr
     fzf
-    kdiff3
   ];
 
   # Let home-manager manage itself
